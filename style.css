@@ -97,13 +97,33 @@ footer {
 
 .presentation {
     text-align: center;
-    padding: 80px 30px;
+    padding: 100px 30px;
+    background-color: transparent;   /* plus de bloc derrière */
 }
 
-.presentation h2 {
-    font-size: 40px;
-}
-
-main a {
+.bonjour {
     color: #ff6b6b;
+    letter-spacing: 5px;
+}
+
+.presentation .nom {
+    font-size: clamp(40px, 8vw, 80px);  /* s'adapte à l'écran */
+    margin: 10px 0;
+}
+
+.bouton {
+    display: inline-block;
+    margin: 20px 8px 0;
+    padding: 14px 28px;
+    border: 1px solid #ff6b6b;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.plein {
+    background-color: #ff6b6b;
+}
+
+main .plein {
+    color: #14080a;
 }
