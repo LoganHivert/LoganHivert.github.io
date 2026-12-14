@@ -127,3 +127,22 @@ footer {
 main .plein {
     color: #14080a;
 }
+
+/*Cards*/
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+main .projet {
+    margin-top: 0;
+    color: #f4f1ed;
+    text-decoration: none;
+    border: 1px solid transparent;
+}
+
+main a.projet:hover {
+    border-color: #ff6b6b;
+}
