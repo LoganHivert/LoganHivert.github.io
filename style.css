@@ -8,7 +8,6 @@ body {
     margin: 0;
 }
 
-
 /*En-tête*/
 
 header {
@@ -118,6 +117,7 @@ footer {
     border: 1px solid #ff6b6b;
     border-radius: 10px;
     text-decoration: none;
+    color: #ff6b6b;
 }
 
 .plein {
@@ -145,4 +145,8 @@ main .projet {
 
 main a.projet:hover {
     border-color: #ff6b6b;
+}
+
+.plus {
+    color: #928077;
 }
